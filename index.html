@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="si">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>WROM-CONFIG-VPN</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@600;700&family=Noto+Sans+Sinhala:wght@400;600&family=JetBrains+Mono:wght@400&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<div class="hero">
+<h1>WROM-<span>CONFIG</span>-VPN</h1>
+<p><span class="pulse"></span>V2Ray config එකක් තෝරන්න, Copy කරන්න, App එකට Import කරන්න.</p>
+</div>
+<p class="note">දැනට තියෙන්නේ උදාහරණ configs. මේවායින් connect වෙන්නේ නැහැ.</p>
+
+<h2>Configs</h2>
+<input id="q" type="search" placeholder="නම හෝ රට අනුව හොයන්න" aria-label="Search">
+<div class="row" id="filters" style="margin-top:8px"></div>
+<div id="list"></div>
+
+<h2>Link එකක් කියවන්න</h2>
+<p class="mute">ඔබේ config link එක paste කරන්න. විස්තර ඔබේ browser එක ඇතුළේම පෙන්වනවා, කොහේවත් යවන්නේ නැහැ.</p>
+<textarea id="in" rows="3" placeholder="vless://..." aria-label="Config link"></textarea>
+<div id="out"></div>
+
+<h2>Setup කරන විදිය</h2>
+<div class="row" id="os"></div>
+<article><ol id="steps"></ol></article>
+<p class="mute">විශ්වාස කරන කෙනෙකුගේ config විතරක් පාවිච්චි කරන්න. Server හිමිකරුට ඔබ connect වෙන sites දැනගන්න පුළුවන්. රටේ නීති සහ network එකේ කොන්දේසි පිළිපදින්න.</p>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
